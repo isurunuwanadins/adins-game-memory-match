@@ -130,7 +130,7 @@ export default function MemoryMatchPage() {
   const gridCols = difficulty === '6x4' ? 'grid-cols-6' : difficulty === '4x5' ? 'grid-cols-5' : 'grid-cols-4';
 
   return (
-    <div className="fixed inset-0 z-[90] w-screen h-screen overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
+    <div className="fixed inset-0 z-[90] w-full h-[100dvh] overflow-hidden flex flex-col bg-[#F3F5F8] dark:bg-[#0B0F17] text-[#0F172A] dark:text-slate-100 transition-colors">
       <header className="h-[52px] shrink-0 bg-white dark:bg-[#111827] border-b border-[#E5E7EB] dark:border-slate-800 px-3 sm:px-4 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 min-w-0">
           <Link
@@ -259,7 +259,7 @@ export default function MemoryMatchPage() {
                   key={card.id}
                   type="button"
                   onClick={() => handleCardClick(index)}
-                  className={`w-14 h-14 sm:w-20 sm:h-20 rounded-2xl border-2 text-2xl sm:text-4xl flex items-center justify-center transition-all cursor-pointer select-none ${
+                  className={`w-11 h-11 sm:w-16 sm:h-16 md:w-20 md:h-20 rounded-2xl border-2 text-2xl sm:text-4xl flex items-center justify-center transition-all cursor-pointer select-none ${
                     card.isMatched
                       ? 'bg-emerald-500/15 border-emerald-500/60 scale-95'
                       : card.isFlipped
