@@ -1,2 +1,7 @@
-# adins-game-memory-match
-Memory Match Studio (game) — Managed by Adins CMS Studio
+# Memory Match Studio
+
+- Type: `game`
+- Slug: `memory-match`
+- Current Version: `v1.0.0`
+
+Managed automatically via Adins CMS Studio.
